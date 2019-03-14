@@ -13,4 +13,4 @@ In separate wiki pages we also look at a similar guide to sending the processed 
 To follow these instructions you will need an Android smart phone with the Alphasense EDT comms software installed. If you don't have this, please follow one of the other guides.
 
 1. Launch the Alphasense comms app
-
+![](C:\Users\Tony Bush\Pictures\Screenshot_20190308-184707.jpg)
